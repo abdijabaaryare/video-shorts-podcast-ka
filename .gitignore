@@ -1,0 +1,12 @@
+# media, build output, downloaded models
+*.mp4
+*.wav
+*.jpg
+*.png
+*.tar.bz2
+asr/sherpa-onnx-*/
+output/
+l.txt
+__pycache__/
+.venv/
+.env*
