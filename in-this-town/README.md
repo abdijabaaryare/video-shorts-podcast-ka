@@ -23,5 +23,6 @@ Waxaa sidoo kale loo baahan yahay `ffmpeg`, Node + `playwright` (Chromium), iyo 
 - `main.js`: shots-ka, kaamirada, captions-ka, countdown-ka iyo cover-ka. Shot kastaa wuxuu ku xiran yahay eray (`shot('L5',0,...)`); haddii sheekada la beddelo, tirooyinkaas hubi.
 - `sets.js`: guriga, waddada iyo qofafka. `kit.js`: texture-yada, wejiyada iyo jirka.
 - `tts.py` + `lex_add.txt`: Kokoro si aamusnaan ah ayuu u boodaa erayada uusan aqoon. `check()` ayaa shaqada joojisa oo ku tusaysa; ereyga ku dar `lex_add.txt`.
+- `voice2x.py`: codka high-pitch ee "2x" (qiyaastii 230 Hz). `PITCH=1.4` wuu dejiyaa, `PITCH=1.8` wuu kor u qaadaa; sawirka dib looma render-gareeyo. `carrier.py` khadadka gaagaaban, `swap.py` waqtiga erayada.
 - `audio.py`: muusigga iyo sound effects-ka, dhammaantood code ayaa sameeya.
 - `serve.js`: `sheet DIR k/n fracs [shots]` (sawirro tijaabo), `render`, `cover`. `render.sh`: qaybo la sii wadi karo.

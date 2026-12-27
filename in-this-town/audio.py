@@ -130,7 +130,7 @@ add(fx,cloth(.4),S[66]+.45,.5,-.3);add(fx,cloth(.4),S[66]+1.15,.5,.1)
 for i in(67,68,69):add(fx,cloth(.32),S[i]+.02,.55,[-.3,0,.3][i-67]);add(fx,thud(),S[i]+.24,.55);add(mus,boom(.9,46),S[i],.45)
 add(fx,cloth(.3),S[71]+.25,.35)
 # L30/31  Cole
-add(mus,riser(1.25),L('L30')+.05,.6);add(fx,cloth(.5),S[72]+.35,.5);x=L('L31');add(mus,boom(2.8,31),x-.03,1.15);add(mus,sting(1.3,46),x-.03,.34);add(mus,ring(2.6,3150),x+.2,.02)
+add(mus,riser(1.25),L('L30')+.05,.6);add(fx,cloth(.5),S[72]+.35,.5);x=L('L31');add(mus,boom(2.8,31),x+.13,1.15);add(mus,sting(1.3,46),x+.13,.34);add(mus,ring(2.6,3150),x+.2,.02)
 # L32 no hook
 add(mus,drone(23,L('L33',5)-L('L32')+.4),L('L32'),.9);add(mus,strings([59,60],2.6,1700,1.2,.2,5),L('L32')+.1,.34);x=L('L32',9);add(mus,boom(2.6,30),x-.02,1.0);add(mus,strings([47,53,59,60],2.8,1300,.02,1.5),x,.6)
 for i in range(4):add(fx,thud(.3),S[78]+.62+i*.06,.32,[-.5,.5,-.2,.2][i])      # one step back
@@ -188,8 +188,8 @@ for j,i in enumerate(cut):add(fx,whoosh(.28+.08*(j%3)),S[i]-.14,[.22,.15,.18][j%
 ir=rg.standard_normal((int(1.9*SR),2))*np.exp(-np.arange(int(1.9*SR))/SR*3.4)[:,None];ir/=np.sqrt((ir**2).sum(0))
 def rev(b,g):return b+g*np.stack([hp(lp(fftconvolve(b[:,c],ir[:,c])[:len(b)],4500),160) for c in(0,1)],1)
 mus=rev(mus,.34)[:N];fx=(rev(fx,.28)+dry)[:N]
-v,sr=sf.read('narr.wav');assert sr==24000
-v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N]
+v,sr=sf.read(__import__('os').environ.get('NARR','narr.wav'))
+v=resample_poly(v,SR//sr,1);v=np.pad(v,(0,max(0,N-len(v))))[:N]
 env=np.sqrt(np.maximum(1e-9,lp(v**2,5)));duck=1-.5*np.clip(env/.06,0,1);mus*=duck[:,None];fx*=(1-.25*np.clip(env/.06,0,1))[:,None]
 bed=mus*.26+fx*.42;pk=abs(bed).max();bed=np.tanh(bed*1.0);n=int(.06*SR);bed[-n:]*=np.linspace(1,0,n)[:,None]
 sf.write('voice48.wav',v,SR);sf.write('bed.wav',bed,SR);print('dur',D,'peak',pk,'rms mus',np.sqrt((mus**2).mean())*.26,'fx',np.sqrt((fx**2).mean())*.42)
