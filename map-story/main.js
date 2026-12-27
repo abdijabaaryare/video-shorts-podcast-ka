@@ -259,3 +259,11 @@ window.draw=(t)=>{gt=t;shk=0;OV.flash=0;OV.depth=null;OV.labels.length=0;OV.dark
 window.shots=S.map(q=>[q.t,q.d]);window.END=END;
 window.grab=async(t,q=.95)=>{window.draw(t);const b=await new Promise(o=>cv.toBlob(o,'image/jpeg',q));return b};
 window.ready=1;
+// ================= COVER (window.cover('solid'|'holo'))
+window.cover=(mode)=>{gt=1.3;shk=0;const cs=SET.cover||set('cover');if(!cs.me){cs.me=person(cs,{...WHO.me,life:1,pack:0},0,0,0,0);cs.pin=G(cs);M(cs.pin,new T.SphereGeometry(.55,48,36),0xf0382c,0,1.45,0);M(cs.pin,new T.SphereGeometry(.23,30,24),0xffffff,0,1.45,.42);const g=new T.ConeGeometry(.5,1.25,48);g.rotateX(Math.PI);M(cs.pin,g,0xf0382c,0,.65,0)}
+ show('water','stars','island','cover');env('night',[0,2,-10],40);sun.intensity=3;wm.color.set(0x23598c);water.position.y=0;isl.position.y=0;wave(gt,.6,0);island(-52,mode==='holo'?1.5:0,0);
+ cs.me.position.set(0,1.1,6);cs.me.face('shock');cs.me.pose({aL:[-2.75,0,.42],aR:[-2.75,0,-.42],head:[-.04,0,.05]});cs.pin.visible=false;cs.pin.position.set(0,15.2,-50);cs.pin.scale.setScalar(6);
+ c.fov=44;c.updateProjectionMatrix();c.position.set(0,4.0,14.2);c.lookAt(0,5.1,0);lamp(pl,2.5,6.5,11,0xffe2bd,55);lamp(pl2,0,9,-28,mode==='holo'?0x5ff2ff:0xffe0b0,420);pl.visible=pl2.visible=true;r.render(s,c);
+ x.setTransform(1,0,0,1,0,0);x.drawImage(r.domElement,0,0);x.scale(K,K);
+ let g=x.createLinearGradient(0,0,0,1500);g.addColorStop(0,'rgba(3,5,20,.75)');g.addColorStop(1,'rgba(3,5,20,0)');x.fillStyle=g;x.fillRect(0,0,2160,1500);g=x.createRadialGradient(1080,2000,1200,1080,1920,2350);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,10,.5)');x.fillStyle=g;x.fillRect(0,0,2160,3840);
+ tx('THIS ISLAND',1080,700,290,'#ffffff',.2);x.save();x.translate(1080,1020);x.rotate(-.025);x.fillStyle='#ff2f25';x.beginPath();x.roundRect(-960,-185,1920,370,70);x.fill();tx("DOESN'T EXIST",0,12,255,'#eaff2e',.17);x.restore()};
