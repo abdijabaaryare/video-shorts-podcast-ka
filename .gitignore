@@ -14,3 +14,8 @@ node_modules
 map-story/models
 map-story/seg/
 map-story/v/
+in-this-town/models
+in-this-town/seg/
+in-this-town/v/
+lex.txt
+shots.json

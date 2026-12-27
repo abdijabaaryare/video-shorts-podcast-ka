@@ -1,0 +1,49 @@
+L1|.10|In this town, you count your family every night at nine.
+L2|.10|If there's one too many, one of you isn't human.
+L3|.16|You get ten minutes to put it outside. Or by morning, the whole house is empty.
+L4|.12|The number on our door says four.
+L5|.42|Tonight, I counted five.
+L6|.14|Mom. Dad. My big brother Cole. My little sister June. And me, Sam.
+L7|.16|Look closely. One of us was never born.
+L8|.10|And the worst part? It doesn't know. It really thinks it's family.
+L9|.10|It even plants its own memories in your head.
+L10|.12|I remember Cole teaching me to ride a bike. I remember the day June was born.
+L11|.26|One of those days never happened.
+L12|.10|Last winter, the Hales next door counted one too many. They panicked, and put out Grandma Rose.
+L13|.14|The next night, they counted again. Still one too many.
+L14|.30|Now the number on their door is zero.
+L15|.10|Nine minutes. Dad sat us around the table. "We ask questions," he said. "Things only family would know."
+L16|.08|"What did we bury in the yard?" "My goldfish," said June.
+L17|.10|"What do I sing when it storms?" asked Mom. Cole hummed the whole song.
+L18|.22|Everybody got everything right.
+L19|.12|Six minutes. That's when I noticed Cole. He hadn't touched his food. And he hadn't looked at me all night.
+L20|.12|"It's him," I said. Cole started to cry.
+L20b|.26|"Sam!" he whispered. "Please, stop talking."
+L21|.10|Then something tapped on the window.
+L22|.20|One. Two. Three. Four. Five.
+L23|.28|It was counting us, too.
+L24|.08|Four minutes. June grabbed my hand.
+L24b|.10|"Check the hooks!"
+L25|.10|By our front door, there's a row of wooden hooks. Grandpa carved a name under each one, the day we were born.
+L26|.18|It can change a memory. It can't change wood.
+L27|.12|We ran. Three minutes. Dad ripped the coats off, one by one.
+L28|.12|Dad. Mom. June.
+L29|.10|One coat left. I grabbed Cole's sleeve, so he couldn't run.
+L30|.45|Dad pulled it down.
+L31|.60|Cole.
+L32|.30|I looked for my name. I looked again. There was no fifth hook.
+L33|.14|Nobody said a word. They all just took one step away from me.
+L34|.24|"It's me!" I said. "It's Sam!" Mom covered her mouth. "It doesn't know," she whispered. "They never know."
+L35|.12|One minute. Dad opened the door. He couldn't even look at me.
+L36|.30|I could have fought. But what if they were right? So I walked out.
+L37|.14|The door locked behind me. And in the dark, a cold hand took mine.
+L38|.16|It was Grandma Rose. "They got it wrong with me too, sweetheart."
+L39|.12|She pointed at our door. The number four was still wet. I wiped it with my sleeve.
+L40|.40|Under the paint was a five.
+L41|.16|"It's never inside," she said. "It just needs an empty chair."
+L42|.30|I ran to the window. Mom. Dad. Cole. June.
+L43|.50|And me.
+L44|.16|It had my face. It was sitting in my chair.
+L45|.12|Mom counted again. Five. Dad checked the number on the door. Five.
+L46|.34|Because I had just wiped it clean.
+L47|.90|"Good," he said. "Everyone's home."
