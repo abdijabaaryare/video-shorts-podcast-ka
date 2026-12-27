@@ -1,0 +1,59 @@
+A1|.16|In this town, nobody is allowed to leave after midnight.
+A2|.12|And the strangest part?
+A3|.26|Nobody knows who made that rule.
+A4|.16|Every night, at exactly {11:59 PM=eleven fifty nine P M}, every street becomes empty.
+A5|.08|Shops close.
+A6|.08|Lights turn off.
+A7|.26|And every door is locked from the inside.
+B1|.12|Nobody talks about it.
+B2|.36|Some houses are empty, and nobody remembers who lived there.
+A8|.16|But one night, a young man named Daniel decided to break the rule.
+B3|.30|Every night, he had the same dream. A dark road. A little girl. And a voice, calling his name.
+A9|.18|He waited until midnight, grabbed his keys, and drove toward the town's only exit.
+B4|.12|One by one, the street lights went out behind him.
+B5|.20|His phone lost its signal.
+B5b|.24|But Daniel kept driving.
+A10|.28|But when he reached the road, he saw something terrifying.
+A11|.30|A sign that wasn't there before.
+A12|.70|It said: "Welcome back, Daniel."
+A13|.16|He immediately stopped the car.
+A14|.12|Because Daniel had never seen that sign before.
+A15|.16|And he had never left this town in his entire life.
+A16|.45|Or at least, that's what he remembered.
+B6|.55|Then something moved behind the sign. Something small.
+A17|.14|He turned around and drove home.
+B7|.30|But every time he looked in the mirror, the sign was still there.
+B7b|.40|He drove faster. The sign got closer.
+A18|.18|But when he entered his house, he found an old photograph on his table.
+B8|.34|The door was still locked. So who put it there?
+A19|.14|It showed him standing outside the town.
+A20|.14|The date on the photograph was twenty years earlier.
+B9|.32|But Daniel hadn't aged a single day.
+A21|.16|And there was something even stranger.
+A22|.14|Standing next to him was a little girl holding a sign.
+A23|.18|The same sign he had just seen on the road.
+A24|.45|But who was the little girl?
+A25|.14|Daniel turned the photograph over.
+A26|.12|And on the back, someone had written:
+A27|.50|"Don't let him remember what happened."
+B10|.50|And the worst part? It was his own handwriting.
+A28|1.10|Suddenly, his phone rang.
+B11|.16|There was still no signal.
+A29|.22|It was an unknown number.
+A30|.45|He answered.
+A31|.24|And a child's voice whispered:
+C1|.45|"Daniel... you finally remembered."
+B12|.22|"Remembered what?" he asked.
+C2|.55|"You promised you would take me with you."
+A32|.55|Then the call ended.
+B13|1.35|And then, three small knocks.
+B14|.35|He opened the door. Nobody was there.
+B15|.26|Just small, wet footprints, leading inside.
+B15b|.75|And they never came back out.
+A33|.16|But the next morning, Daniel disappeared.
+B16|.16|His car was gone. His house was empty.
+A34|.14|And nobody in the town remembered him.
+B17|.28|Not his neighbors. Not his friends. Not even his own mother.
+A35|.50|Except for one person.
+A36|.60|The little girl in the photograph.
+B18|1.70|And tonight, she is painting a new sign.

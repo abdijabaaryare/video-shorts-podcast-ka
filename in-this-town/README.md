@@ -26,3 +26,13 @@ Waxaa sidoo kale loo baahan yahay `ffmpeg`, Node + `playwright` (Chromium), iyo 
 - `voice.py`: codka sheekada, oo ku eg tusaalaha @larpniverse (cod "Adam" ah, 1.36x, qiyaastii 176 Hz). `PITCH=1.3` wuu dejiyaa, `PITCH=1.45` wuu kor u qaadaa; sawirka dib looma render-gareeyo. `swap.py` waqtiga erayada.
 - `audio.py`: muusigga iyo sound effects-ka, dhammaantood code ayaa sameeya.
 - `serve.js`: `sheet DIR k/n fracs [shots]` (sawirro tijaabo), `render`, `cover`. `render.sh`: qaybo la sii wadi karo.
+
+## Qaybta labaad: `midnight/` (Daniel, "Nobody leaves after midnight")
+
+    ./midnight/build.sh   # output/midnight_4k.mp4 + output/midnight_cover.png
+
+- `engine.js` (la wadaago): render-ka, iftiinka, kaamirada siman, blur-ka gadaal, captions-ka, iyo shaxda shots-ka. Qayb kasta oo cusub halkan ka bilow.
+- `midnight/script.txt`: sadarrada A* waa sheekada milkiilaha (sida ay ahayd), B* waa tension/su'aalo lagu daray, C* waa codka gabadha yar.
+- `midnight/sets.js`: magaalada, guryaha, waddada kaynta, gaariga + muraayadda, qolka, sawirka iyo taleefanka. `midnight/main.js`: shots-ka iyo cover-ka.
+- `midnight/voice.py` -> `align.py` -> `audio.py` -> `mix.sh`: codka, waqtiga erayada, muusigga/sound effects-ka, isku darka.
+- Tijaabo degdeg ah: `K=.1667 EP=midnight/ node serve.js sheet DIR 0/1 .3,.85`.
