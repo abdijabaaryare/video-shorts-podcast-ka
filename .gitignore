@@ -10,3 +10,7 @@ l.txt
 __pycache__/
 .venv/
 .env*
+node_modules
+map-story/models
+map-story/seg/
+map-story/v/

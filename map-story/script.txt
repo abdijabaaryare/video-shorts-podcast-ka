@@ -1,0 +1,33 @@
+L1|.18|Our ship is about to crash into an island.
+L2|.2|The map says it's right here. An island bigger than Manhattan.
+L3|.10|The captain slows down. Everyone grabs something.
+L4|.5|Three... Two... One.
+L5|1.0|Nothing.
+L6|.3|We sailed straight through it. No sand. No rocks. Just black water, more than a thousand meters deep.
+L7|.25|This really happened, in twenty twelve. And that island was even on Google Maps.
+L8|.25|So, who put a fake island on the map?
+L9|.15|In eighteen seventy six, a whaling ship reported land here. They were wrong. But a mapmaker drew it anyway.
+L10|.35|Then another mapmaker copied him. And another copied that one. For more than a hundred years.
+L11|.12|Okay, that was a mistake. But some mapmakers put fake places on the map on purpose.
+L12|.25|Why would anyone do that?
+L13|.30|To catch a thief.
+L14|.15|Two mapmakers in New York mixed up the letters of their names, and invented a town: Aglow.
+L15|.15|It was a trap. If Aglow ever showed up on someone else's map, they copied.
+L16|.35|And one day, it did. Busted!
+L17|.20|But the other company said: we didn't copy you. That town is real. Go and look.
+L18|.25|And on that empty road, there was a building. The Aglow General Store.
+L19|.25|Wait. How does a fake town get a real store?
+L20|.4|The owner saw the name on a map. And he believed it.
+L21|.20|So a map can create a town. But there's also a place that no country wants.
+L22|.15|It's here, between Egypt and Sudan. In eighteen ninety nine, the British drew one border. Three years later, they drew another.
+L23|.15|Each country picked the line that gives it this big piece, by the sea. But to get it, you have to give up this small one.
+L24|.45|So neither country claims it. Stand here, and you're standing in no country at all.
+L25|.15|But the biggest trick is the map on your classroom wall.
+L26|.15|Look at Greenland. It looks as big as Africa, right? Now watch what happens when I move it.
+L27|.45|It shrinks. Africa is actually fourteen times bigger.
+L28|.20|Why would a map lie like that?
+L29|.35|Because the Earth is round, and paper is flat. To flatten a ball, you have to stretch it. And the top stretches the most.
+L30|.20|So every flat map you've ever seen is lying to you about something.
+L31|.15|And that island? It stayed on maps for over a hundred years.
+L32|.35|So what else is on your map right now, that isn't really there?
+L33|.05|Because tonight...

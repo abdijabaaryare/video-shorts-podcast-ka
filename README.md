@@ -24,3 +24,7 @@ Natiijadu waxay ku soo baxaysaa `output/podcast_short_captions.mp4`.
 Video cusub: samee `words.json` cusub, dib u qor `phrases.txt`, `prep.py`-na ka beddel `end` (halka video-gu ku dhammaado).
 
 Videos-ka repo-ga kuma jiraan.
+
+## map-story
+
+Video 3D ah oo khariidadaha ku saabsan. Eeg `map-story/README.md`.
